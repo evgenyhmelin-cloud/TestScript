@@ -1,0 +1,2 @@
+print("ttt ttt ttt ")
+
